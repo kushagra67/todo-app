@@ -140,7 +140,7 @@ export default function ToDoApp() {
                 Clear completed
               </button>
             </div>
-            <div className="text-xs">Tip: tasks are saved in localStorage</div>
+
           </div>
         </div>
       </div>
